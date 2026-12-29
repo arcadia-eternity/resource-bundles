@@ -1,0 +1,158 @@
+{
+  "formatVersion": 1,
+  "commit": "a0f5b256cdbb781740bea31aa1204c73236f3757",
+  "releases": {
+    "packs/base": "data-pack-base-v7.5.0",
+    "packs/environment-default": "environment-default-v7.4.7",
+    "packs/environment-training-120": "environment-training-120-v7.4.7",
+    "packs/environment-random-battle": "environment-random-battle-v7.4.7"
+  },
+  "environments": [
+    {
+      "name": "@arcadia-eternity/environment-default",
+      "version": "7.4.7",
+      "integrity": "sha512-JaHF3pUuT1dVmgYRNyssolUFNGKtkVVmbOA6wUaTykQOPwlWJ8A2nl9PV5oh/ANRZTut+gg40JtbOyqBXUVOpw==",
+      "dependencies": {
+        "@arcadia-eternity/data-pack-base": "7.5.0",
+        "@arcadia-eternity/golden-zodiac-community": "0.1.13",
+        "@arcadia-eternity/seven-purgatories-community": "0.1.12",
+        "@arcadia-eternity/celestial-guardians-community": "0.1.14"
+      }
+    },
+    {
+      "name": "@arcadia-eternity/environment-training-120",
+      "version": "7.4.7",
+      "integrity": "sha512-Y5th1lQlwmBYlJHfAUgO1Nx7dBwz5ZAVWCwurCpNfe8qiDO4fwJEnpQr3KPuomM7Xf4SOIplK/LiYjjcav6S7A==",
+      "dependencies": {
+        "@arcadia-eternity/data-pack-base": "7.5.0",
+        "@arcadia-eternity/golden-zodiac-community": "0.1.13",
+        "@arcadia-eternity/seven-purgatories-community": "0.1.12",
+        "@arcadia-eternity/celestial-guardians-community": "0.1.14"
+      }
+    },
+    {
+      "name": "@arcadia-eternity/environment-random-battle",
+      "version": "7.4.7",
+      "integrity": "sha512-LkDml35eMAohQ/FWKQmvKz/N9WUclRy6Q9PaG/qAoyOjuc1HgS0qIIwPkPsTJd5oIpFAB6yPCk88oZlk6SWGfg==",
+      "dependencies": {
+        "@arcadia-eternity/data-pack-base": "7.5.0",
+        "@arcadia-eternity/golden-zodiac-community": "0.1.13",
+        "@arcadia-eternity/seven-purgatories-community": "0.1.12",
+        "@arcadia-eternity/celestial-guardians-community": "0.1.14"
+      }
+    }
+  ],
+  "packages": [
+    {
+      "name": "@arcadia-eternity/data-pack-base",
+      "namespace": "base",
+      "version": "7.5.0",
+      "integrity": "sha512-RSdZZ6Tc5uAB7jdqOd4SNnBvgMEGK/BjYiYEAYs85TVEFro/UxHDF0/K6glYZUPwH9MEwzBSQx9r0ysmTyvDBA=="
+    },
+    {
+      "name": "@arcadia-eternity/golden-zodiac-community",
+      "version": "0.1.13",
+      "namespace": "golden-zodiac-community",
+      "integrity": "sha512-yX5DABCUUHHsXs0GRpWaIeoSXW2u7BAhWihQPC9tvyfFF3ycQQyVYK3axeYSh0iQdS/jrU4wAoM8GUYNbm9w2g=="
+    },
+    {
+      "name": "@arcadia-eternity/seven-purgatories-community",
+      "version": "0.1.12",
+      "namespace": "seven-purgatories-community",
+      "integrity": "sha512-luK/MisNBZc0q9E0BzNYwaLEWdsvu5nC/qw4PHvI/c9TtOzwvNUb2QCLvZOaXUgKeutaa7LB1vTaU2NUHpBSOA=="
+    },
+    {
+      "name": "@arcadia-eternity/celestial-guardians-community",
+      "version": "0.1.14",
+      "namespace": "celestial-guardians-community",
+      "integrity": "sha512-EzEuooBg0X87MqQ0GTbbBW/eTR2mGu4DKq4c2WSTe6O7RdXa9S8L+4y6LPuwqEQhCHkLuQkCm2vv+Huxig75Ww=="
+    },
+    {
+      "name": "@arcadia-eternity/joseph-community",
+      "version": "0.1.13",
+      "namespace": "joseph-community",
+      "integrity": "sha512-T8RaRBIlyN0nSqpdlJGnNc8ZkZ6KDwd2MO/euzpRk8BO1mZ5t3DBLkbExtCBU1LuGZFKowt0Y52lan0+SluaaQ=="
+    },
+    {
+      "name": "@arcadia-eternity/northern-spirit-beasts-community",
+      "version": "0.1.10",
+      "namespace": "northern-spirit-beasts-community",
+      "integrity": "sha512-59BpnUEDiyYCw72/p8yLnWNAmv+JcgyJyJwPpEgkOS8dNB+zAxT68xQRiX9aYtu6tZT0/KAdkEaDy0qWkpZPUQ==",
+      "media": {
+        "huanlingshou-fight": "d36ba36b66f053df77c2801b3bcf38ea27f49bf043a8f9835234204ae63b36a0",
+        "huanlingshou-icon": "f563b0d062c75c38e9865ebfe45b5baefb48133a3bba1867496aee5797703eb0",
+        "huanlingshou-portrait": "a6ff183b66780752417e26c31326ce127e17fe3e544840ed3ad04db0bc9e2446",
+        "icon-3403": "265387d6abfa0dfa2407a2bd8571569c17c592b28203e80cfa0c628e3946d40c",
+        "icon-3404": "b89620d3684492c6b63c58b2602064a695d4b3df08f0816445fa9027ec35f667",
+        "icon-3405": "42f4654d8c5c6467998c0d8e762cc8b314fae34033a72a6eae8f5fa1e0764fd1",
+        "icon-3406": "75cb85edcbd2829842859ad6c097b66f924d5bbebe01b50bede6d323e4fe72e7",
+        "icon-3407": "355378eab50117808bdd2b1744203dc664b3d1970c9a42aff76f250cf519a1d0",
+        "icon-3408": "7c9dddc86ddb6a7ac19e9d1bb81ec01a8322a93ffcc97ef0bbd24e211a3792a7",
+        "icon-3448": "3f53f2fd914c4846d78a6b221190ad2c1979955f4d86d9d3ac0c00257a67aa38",
+        "icon-3468": "ce89930beb662fadcb156c5c17e73b5ef4d7f5d2e497f92e2684af53d0c414bd",
+        "icon-3469": "e95bbb123bd8ea9af969792a79d2630ba4061c3a24344aefc454661c17cc9d1b",
+        "icon-3513": "28c97b9e4cbc1f0b8659614dc97a963777e14c2b43b10cc5c2d4604827d5e33f",
+        "icon-3514": "c184df04a75cc7208703ec96cd729cf50cdad2d0f2cf9c9f3f645cefc89071b3",
+        "icon-3515": "c66e7f5dfa9741a57c65da17ec978bf97f5ca917b9060468caf1453fd8d72d44",
+        "icon-3517": "65779705bf2975c7cb7f4ff93779a271c0a72c80253c30c2e5f3d673c6efb184",
+        "icon-3518": "52356dcb162cb2a2867ec7691736bbb958504cd199e8cf9f77e123761a8b8853",
+        "icon-3573": "c9adf721613509c1a3aaab26a05782eb5806694500ace014d03187ab6d12f108",
+        "icon-3574": "f87489d65466f8b6a499009dbe1c7bd7072b270a78c508cc35d1be5c7166fb12",
+        "icon-3575": "63480159b630570f7e02b70bc9432220631d11523d7a1f9190eb9a1c58e9cc7d",
+        "icon-3576": "cce560dd2d9a982844fda3022c8c39ec2d48fb27be291cbdc04c908f84dcd0f3",
+        "icon-3618": "9971fab73be789bde6eb57b60f06c2a4bc872e0907b201c8db6244ddc7fe2ff8",
+        "icon-3619": "196320f8ff833cb6d3582c8b33a05b5d04ad1415ea816bc4736518058f764b16",
+        "icon-3620": "aebdd30bbb0fae7f094b577a1345993b90b47feae6a736e7cccba66d211091ef",
+        "icon-3621": "7ed7b97bed85c74bc5527ae3857980f68907597af26a2ce872ac918f208267a2",
+        "icon-3622": "d2a84507314d878aa561aadb60d5de87b932f2ad891b5a9beafff1b9e3e7964f",
+        "icon-3663": "c3066540aecc2f3a77b78b94260ca3f19d68785d56c67ba8d3de994040a08e0c",
+        "icon-3664": "7bc881742c9d7aeb71321e5fee3048fbde5b86034c66a0569e4eb227281a7707",
+        "icon-3665": "fcfe058262c1007e3bc86cdea3490b0d24c36f43fff46dd4128903fe9c198c95",
+        "icon-3666": "5aaed020d44471f39f83ec10fdc1df539d3d60633840ec36b5236714c8e418a5",
+        "icon-3667": "c4765c4f37a86bb3687ffc91bc54d0db60a1b69b3112fdb301bd3283e38cd1a7",
+        "icon-3668": "f465d61c19f5c77290b668498ae548aab7b34e1d0ff1938fd88713f2f85146cd",
+        "icon-3677": "a9d452dc72bb8da8de359e435cea99462a9d789a66871f2749c20df196465147",
+        "icon-3678": "296d9e215c14305038b28127f8e8518bf705c41e1240c73775c435fce166e79c",
+        "icon-3679": "0052bd6dbf7b097ebd48037438a76a51736856191285982f7134e34a23a91b85",
+        "icon-3680": "c805191042ade70a473b2b8873e34e510f40e1a4d8408aa47a8dab8fa77c4dad",
+        "icon-3681": "89a37afa68ceca061e7d762a1df698acef736a552ff3903df385382eb31de441",
+        "icon-3688": "ab6cc36126d3990c39cad31283e3d1504d019c0b22a2c93c3d8b9aad5eacb781",
+        "mailingshou-fight": "771cdb779b25df745c598acadb287437783c05b7f6e75bc6c27bcf690a20dac2",
+        "mailingshou-icon": "98b0470cd0880d04fbe68f6cda3ce59d1e76db0f35060624b53f47e8d6334948",
+        "mailingshou-portrait": "fa0b467b1805c974a8644544f9bd4fa81935bb0a3c3166bb854fed1267364f9f",
+        "mulingshou-fight": "39a708154d05a895d90226b1eb128e0ea41c50e936bbffe9b239860310bed00a",
+        "mulingshou-icon": "d30ed96253858ad6ad820871c8667213f76b0abf2d70eac719f852e00c2f7451",
+        "mulingshou-portrait": "ed1834add87ffad2dfd953f241fe7e66fc4ee251b0fb69d58f1e7a562ed4a5d5",
+        "qinlingshou-fight": "39643711a48a08a3c9291d3332f6dc25fd079877738b179537546fff3ab6441f",
+        "qinlingshou-icon": "54a9c2ca1b555d28beb601fc1cbdd0403cf958a5656813fac8cb16d6c22ade01",
+        "qinlingshou-portrait": "f90129490fecab784113b7c8e68d20bbcc4ef9428ae8079f38ed2eded7a9208e",
+        "yilingshou-fight": "91b567f5c234a5b53549e4ea86d701577bbc21f6fa3a24f4b5e62ef72db57b94",
+        "yilingshou-icon": "c48a9b3445508c89654e17a468ce753efe3421f5ae8ea317880ac3583a00a752",
+        "yilingshou-portrait": "ec609e4606cba308eca3627aa37ae03298932777f613ccddd7303b9974cf0ff4",
+        "yuelingshou-fight": "a6728584e1a34aee9bca78028c08e4961ba7784b4f7c58a5ec8eafd7dfcc4a07",
+        "yuelingshou-icon": "1a5c093d9d661fd9a11b27766a989ee100efd70437517aa94e7c801735d2be17",
+        "yuelingshou-portrait": "9b5239ad89603971ab03bd1ccb61568a38a3b095592e32bfe2f6f4b19e5f5c64",
+        "zhaolingshou-fight": "f88c48a8b433860bd85a873b99e505fddaa58c9120a9d3d7984da5b3f4a8b3e5",
+        "zhaolingshou-icon": "e1d64ce014dbec26d66f1de050451ad4d458b85d79bb1daa55b9af82ab57e771",
+        "zhaolingshou-portrait": "188fc54aa84b0312efcdef5152f28f0db64458c6946ff8c505d0615cd93cb5b0"
+      }
+    },
+    {
+      "name": "@arcadia-eternity/southern-soul-beasts-community",
+      "version": "0.1.11",
+      "namespace": "southern-soul-beasts-community",
+      "integrity": "sha512-i4vRLzZyvGwjoiT0q6oi0CfPrIf7Xx3qOkb/MvzqQze/nlHyufYsbWS1Q6pCWRX2IJgnVGH3S/zq247pzHFQkQ==",
+      "media": {
+        "icon-11056": "a29c5c5598c52a275782bb2ca20a723414ae5ac14e8a0b2e6289ce9989fd410d",
+        "icon-11379": "9dd7460c007d58026bc38119cab612e950c13906733b1835833c93e468e0ef31",
+        "icon-11516": "fd947326432fc17f4faa30fb8a02e944ad63476f42a343561e8673226b003648"
+      }
+    },
+    {
+      "name": "@arcadia-eternity/phantom-knights-community",
+      "version": "0.1.1",
+      "namespace": "phantom-knights-community",
+      "integrity": "sha512-v+rutrsqJtaA1zM/AyatIjYXd+DH8tbTF7HpyVeZQ3q0fy3CLWpXIv0VWcT20pob0iS+uszpHXwN0jshfJ/KhA=="
+    }
+  ]
+}
